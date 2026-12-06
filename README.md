@@ -95,7 +95,7 @@ I hold an **M.Sc.** and a **B.Sc.** in **Software Engineering** from [Universida
 [ **18/20** ] - [Projeto de Informática](https://github.com/Katilho/Projeto-de-Informatica-2024-2025) *(Informatics Project)* <br>
 
 #### 2<sup>nd</sup> year 2<sup>nd</sup> semester
-[ **17/20** ] - [Dissertação de Mestrado](https://github.com/Katilho/Master-Thesis) *(Master Thesis Dissertation)* <br>
+[ **17/20** ] - [Dissertação de Mestrado](https://github.com/Katilho/Master-Thesis) *(Master Thesis Dissertation: AI Home Assistant with Open-Source LLMs)* <br>
 
 ---
 
