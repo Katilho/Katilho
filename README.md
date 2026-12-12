@@ -46,64 +46,64 @@ I hold an **M.Sc.** and a **B.Sc.** in **Software Engineering** from [Universida
 
 ### Licenciatura em Engenharia Informática *(Bachelor's Degree in Software Engineering)*
 <!--1. #### 1<sup>st</sup> year 1<sup>st</sup> semester
-[ **14/20** ] - [Laboratórios de Informática I](https://github.com/Katilho/LI1) *(Informatics Labs I)*
+[ **14/20** ] - [Laboratórios de Informática I](https://github.com/pedromartinscst/LI1) *(Informatics Labs I)*
 -->
 
 #### 1<sup>st</sup> year 2<sup>nd</sup> semester
-[ **17/20** ] - [Laboratórios de Informática II](https://github.com/Katilho/LI2) *(Informatics Labs II)*
+[ **17/20** ] - [Laboratórios de Informática II](https://github.com/pedromartinscst/LI2) *(Informatics Labs II)*
 
 ---
 
 #### 2<sup>nd</sup> year 1<sup>st</sup> semester
-[ **17/20** ] - [Laboratórios de Informática III](https://github.com/Katilho/LI3) *(Informatics Labs III)*
+[ **17/20** ] - [Laboratórios de Informática III](https://github.com/pedromartinscst/LI3) *(Informatics Labs III)*
 
 #### 2<sup>nd</sup> year 2<sup>nd</sup> semester
-[ **17/20** ] - [Sistemas Operativos](https://github.com/Katilho/SO) *(Operating Systems)* <br>
-[ **17/20** ] - [Programação Orientada aos Objetos](https://github.com/Katilho/POO) *(Object-Oriented Programming)* <br>
-[ **18/20** ] - [Investigação Operacional](https://github.com/Katilho/IO) *(Operational Research)* <br>
-[ **18/20** ] - [Redes de Computadores](https://github.com/Katilho/RC) *(Computer Networks)* <br>
+[ **17/20** ] - [Sistemas Operativos](https://github.com/pedromartinscst/SO) *(Operating Systems)* <br>
+[ **17/20** ] - [Programação Orientada aos Objetos](https://github.com/pedromartinscst/POO) *(Object-Oriented Programming)* <br>
+[ **18/20** ] - [Investigação Operacional](https://github.com/pedromartinscst/IO) *(Operational Research)* <br>
+[ **18/20** ] - [Redes de Computadores](https://github.com/pedromartinscst/RC) *(Computer Networks)* <br>
 
 ---
 
 #### 3<sup>rd</sup> year 1<sup>st</sup> semester
-[ **18/20** ] - [Inteligência Artificial](https://github.com/Katilho/Trabalho-Inteligencia-Artificial) *(Artificial Intelligence)* <br>
-[ **19/20** ] - [Sistemas Distribuídos](https://github.com/Katilho/Trabalho-SD-2022-2023) *(Distributed Systems)* <br>
+[ **18/20** ] - [Inteligência Artificial](https://github.com/pedromartinscst/Trabalho-Inteligencia-Artificial) *(Artificial Intelligence)* <br>
+[ **19/20** ] - [Sistemas Distribuídos](https://github.com/pedromartinscst/Trabalho-SD-2022-2023) *(Distributed Systems)* <br>
 [ **20/20** ] - [Comunicações por Computador](https://github.com/Miguelcj1/CC_TP2) *(Computer Communications)* <br>
 
 #### 3<sup>rd</sup> year 2<sup>nd</sup> semester
-[ **17/20** ] - [Aprendizagem e Decisões Inteligentes](https://github.com/Katilho/Trabalho-ADI-2022-2023) *(Learning and Intelligent Decisions)* <br>
-[ **19/20** ] - [Computação Gráfica](https://github.com/Katilho/Trabalho-CG-2022-2023) *(Computer Graphics)* <br>
-[ **17/20** ] - [Processamento de Linguagens](https://github.com/Katilho/Trabalho-PL-2022-2023) *(Language Processing)* <br>
-[ **20/20** ] - [Engenharia Web](https://github.com/Katilho/Trabalho-EW-2022-2023) *(Web Engineering)* <br>
+[ **17/20** ] - [Aprendizagem e Decisões Inteligentes](https://github.com/pedromartinscst/Trabalho-ADI-2022-2023) *(Learning and Intelligent Decisions)* <br>
+[ **19/20** ] - [Computação Gráfica](https://github.com/pedromartinscst/Trabalho-CG-2022-2023) *(Computer Graphics)* <br>
+[ **17/20** ] - [Processamento de Linguagens](https://github.com/pedromartinscst/Trabalho-PL-2022-2023) *(Language Processing)* <br>
+[ **20/20** ] - [Engenharia Web](https://github.com/pedromartinscst/Trabalho-EW-2022-2023) *(Web Engineering)* <br>
 
 ---
 
 ### Mestrado em Engenharia Informática *(Master's Degree in Software Engineering)*
 #### 1<sup>st</sup> year 1<sup>st</sup> semester
-[ **18/20** ] - [Engenharia de Serviços em Rede](https://github.com/Katilho/Trabalho-ESR-2023-2024) *(Network Services Engineering)* <br>
-[ **19/20** ] - [Aplicações e Serviços de Computação em Nuvem](https://github.com/Katilho/Trabalho-ASCN-2023-2024) *(Cloud Computing Applications and Services)* <br>
+[ **18/20** ] - [Engenharia de Serviços em Rede](https://github.com/pedromartinscst/Trabalho-ESR-2023-2024) *(Network Services Engineering)* <br>
+[ **19/20** ] - [Aplicações e Serviços de Computação em Nuvem](https://github.com/pedromartinscst/Trabalho-ASCN-2023-2024) *(Cloud Computing Applications and Services)* <br>
 
 #### 1<sup>st</sup> year 2<sup>nd</sup> semester 
-[ **20/20** ] - [Administração de Bases de Dados](https://github.com/katilho/Trabalho-ABD-2023-2024) *(Database Administration)* <br> 
-[ **19/20** ] - [Arquiteturas Aplicacionais / Sistemas Interativos Confiáveis](https://github.com/katilho/Trabalho-AA-SIC-2023-2024) *(Application Architectures / Reliable Interactive Systems)* <br>
-[ **19/20** ] - [Agentes e Sistemas Multi-Agente](https://github.com/katilho/Trabalho-ASM-2023-2024) *(Agents and Multi-Agent Systems)* <br>
-[ **18/20** ] - [Sensorização e Ambiente](https://github.com/katilho/Trabalho-SA-2023-2024) *(Ambient Intelligence)* <br>
+[ **20/20** ] - [Administração de Bases de Dados](https://github.com/pedromartinscst/Trabalho-ABD-2023-2024) *(Database Administration)* <br> 
+[ **19/20** ] - [Arquiteturas Aplicacionais / Sistemas Interativos Confiáveis](https://github.com/pedromartinscst/Trabalho-AA-SIC-2023-2024) *(Application Architectures / Reliable Interactive Systems)* <br>
+[ **19/20** ] - [Agentes e Sistemas Multi-Agente](https://github.com/pedromartinscst/Trabalho-ASM-2023-2024) *(Agents and Multi-Agent Systems)* <br>
+[ **18/20** ] - [Sensorização e Ambiente](https://github.com/pedromartinscst/Trabalho-SA-2023-2024) *(Ambient Intelligence)* <br>
 
 ---
 
 #### 2<sup>nd</sup> year 1<sup>st</sup> semester
-[ **18/20** ] - [Projeto de Informática](https://github.com/Katilho/Projeto-de-Informatica-2024-2025) *(Informatics Project)* <br>
+[ **18/20** ] - [Projeto de Informática](https://github.com/pedromartinscst/Projeto-de-Informatica-2024-2025) *(Informatics Project)* <br>
 
 #### 2<sup>nd</sup> year 2<sup>nd</sup> semester
-[ **17/20** ] - [Dissertação de Mestrado](https://github.com/Katilho/Master-Thesis) *(Master Thesis Dissertation: AI Home Assistant with Open-Source LLMs)* <br>
+[ **17/20** ] - [Dissertação de Mestrado](https://github.com/pedromartinscst/Master-Thesis) *(Master Thesis Dissertation: AI Home Assistant with Open-Source LLMs)* <br>
 
 ---
 
 
-<!--![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=katilho&layout=compact&theme=dracula&hide_border=true)-->
+<!--![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pedromartinscst&layout=compact&theme=dracula&hide_border=true)-->
 
 <!--
-![My GitHub stats](https://github-readme-stats.vercel.app/api?username=Katilho&count_private=true&show_icons=true&theme=dracula&hide=contribs&hide_border=true)  
+![My GitHub stats](https://github-readme-stats.vercel.app/api?username=pedromartinscst&count_private=true&show_icons=true&theme=dracula&hide=contribs&hide_border=true)  
 
-![](https://komarev.com/ghpvc/?username=Katilho)
+![](https://komarev.com/ghpvc/?username=pedromartinscst)
 -->
